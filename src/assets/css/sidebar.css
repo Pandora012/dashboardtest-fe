@@ -1,0 +1,117 @@
+/* ================================================
+   FILE: src/assets/css/sidebar.css
+   FUNGSI: Styling khusus untuk komponen Sidebar
+   ================================================ */
+
+.sidebar {
+  width: 220px;
+  min-width: 220px; /* ← TAMBAH INI */
+  flex-shrink: 0; /* ← TAMBAH INI */
+  min-height: 100vh;
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.logo-icon {
+  width: 34px;
+  height: 34px;
+  background: var(--accent);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  color: white;
+}
+
+.logo-text {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--text-main);
+}
+
+.logo-text span {
+  color: var(--accent);
+}
+
+/* Nav label (judul grup) */
+.nav-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 0 12px;
+  margin-bottom: 8px;
+}
+
+/* Nav item (menu button) */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: all 0.2s;
+  margin-bottom: 2px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: rgba(108, 99, 255, 0.12);
+  color: var(--accent);
+}
+
+.nav-item.active {
+  font-weight: 600;
+}
+
+.nav-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* Nav group (pembungkus tiap grup menu) */
+.nav-group {
+  margin-bottom: 24px;
+}
+
+/* Sidebar footer (logout) */
+.sidebar-footer {
+  margin-top: auto;
+}
+
+.logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--accent2);
+  transition: all 0.2s;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 101, 132, 0.1);
+}

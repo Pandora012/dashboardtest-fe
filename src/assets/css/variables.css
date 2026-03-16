@@ -1,0 +1,53 @@
+/* ================================================
+   FILE: src/assets/css/variables.css
+   FUNGSI: Menyimpan semua CSS variable (tema warna)
+           dan global reset styles
+   ================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Warna background */
+  --bg-dark: #0d1117;
+  --bg-card: #161b25;
+  --bg-sidebar: #111520;
+
+  /* Warna aksen */
+  --accent: #6c63ff;
+  --accent2: #ff6584;
+  --accent3: #43e97b;
+
+  /* Warna teks */
+  --text-main: #e8eaf0;
+  --text-muted: #7a8399;
+
+  /* Warna border & lainnya */
+  --border: #232a38;
+  --gold: #f5c542;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  /* HAPUS display: flex dari sini */
+}
+
+/* Scrollbar custom */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}

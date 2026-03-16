@@ -1,0 +1,176 @@
+/* ================================================
+   FILE: src/assets/css/rightsidebar.css
+   FUNGSI: Styling untuk sidebar kanan
+           (UserCard, CalendarWidget, JadwalList)
+   ================================================ */
+
+/* ── User Card ── */
+.user-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.user-avatar {
+  width: 60px; height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6c63ff, #43e97b);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: white;
+  margin-bottom: 12px;
+  border: 3px solid rgba(108, 99, 255, 0.4);
+}
+
+.user-greeting {
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.user-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--text-main);
+}
+
+.user-sub {
+  font-size: 11px;
+  color: var(--accent);
+  margin-top: 3px;
+}
+
+/* ── Calendar Widget ── */
+.calendar-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.cal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.cal-month {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.cal-nav { display: flex; gap: 6px; }
+
+.cal-nav button {
+  width: 24px; height: 24px;
+  border-radius: 6px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12px;
+}
+
+.cal-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.cal-day-label {
+  text-align: center;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-muted);
+  padding: 4px 0;
+}
+
+.cal-date {
+  text-align: center;
+  font-size: 12px;
+  padding: 5px 2px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: var(--text-muted);
+  transition: all 0.15s;
+}
+
+.cal-date:hover { background: rgba(108, 99, 255, 0.15); color: var(--accent); }
+
+.cal-date.today {
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+}
+
+.cal-date.has-event::after {
+  content: '';
+  display: block;
+  width: 4px; height: 4px;
+  border-radius: 50%;
+  background: var(--accent3);
+  margin: 1px auto 0;
+}
+
+/* ── Jadwal Pemateri ── */
+.jadwal-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.jadwal-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.jadwal-item:last-child { border-bottom: none; padding-bottom: 0; }
+.jadwal-item:first-child { padding-top: 0; }
+.jadwal-item:hover { opacity: 0.8; }
+
+.jadwal-dot {
+  width: 4px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.jadwal-info { flex: 1; }
+
+.jadwal-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: 3px;
+}
+
+.jadwal-time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.jadwal-arrow {
+  color: var(--text-muted);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}

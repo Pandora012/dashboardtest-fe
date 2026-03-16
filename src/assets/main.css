@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  /* HAPUS display:flex dari sini, sudah ada di variables.css */
+}
+
+#app {
+  display: flex; /* ← TAMBAH */
+  flex: 1; /* ← TAMBAH — isi penuh body */
+  width: 100%;
+  min-height: 100vh;
+}
